@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" width="100%" height="250" role="img" aria-label="ProfessorFilou – Finn">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f0f1d" />
+      <stop offset="50%" stop-color="#191632" />
+      <stop offset="100%" stop-color="#261747" />
+    </linearGradient>
+
+    <linearGradient id="bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="50%" stop-color="#C084FC" />
+      <stop offset="100%" stop-color="#5865F2" />
+    </linearGradient>
+
+    <radialGradient id="glow1" cx="22%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow2" cx="82%" cy="68%" r="48%">
+      <stop offset="0%" stop-color="#5865F2" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#5865F2" stop-opacity="0" />
+    </radialGradient>
+
+    <style>
+      .kicker {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 13px;
+        font-weight: 700;
+        fill: #c4b5fd;
+        letter-spacing: 1.5px;
+      }
+      .title {
+        font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        font-size: 46px;
+        font-weight: 800;
+        fill: #ffffff;
+        letter-spacing: -0.6px;
+      }
+      .tagline {
+        font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        font-size: 17px;
+        fill: #e2e0f5;
+      }
+      .badge-txt {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 12.5px;
+        font-weight: 600;
+        fill: #f5f3ff;
+      }
+      .float-a {
+        animation: driftA 5.5s ease-in-out infinite;
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+      .float-b {
+        animation: driftB 4.2s ease-in-out infinite;
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+      .bar-anim {
+        stroke-dasharray: 340;
+        stroke-dashoffset: 340;
+        animation: wipe 1.3s cubic-bezier(0.22, 1, 0.36, 1) forwards, glowPulse 3.6s ease-in-out 1.3s infinite;
+      }
+      .cursor {
+        animation: blink 1s step-end infinite;
+      }
+
+      @keyframes driftA {
+        0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+        50% { transform: translate(-6px, -11px) rotate(4deg); }
+      }
+      @keyframes driftB {
+        0%, 100% { transform: translate(0px, 0px) scale(1); }
+        50% { transform: translate(5px, 9px) scale(1.06); }
+      }
+      @keyframes wipe {
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes glowPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.55; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <rect width="960" height="250" rx="20" fill="url(#bg)" />
+  <rect width="960" height="250" rx="20" fill="url(#glow1)" />
+  <rect width="960" height="250" rx="20" fill="url(#glow2)" />
+  <rect x="1" y="1" width="958" height="248" rx="19" fill="none" stroke="#8B5CF6" stroke-opacity="0.35" stroke-width="1.5" />
+
+  
+  <g opacity="0.14" stroke="#C084FC" stroke-width="1">
+    <line x1="700" y1="32" x2="700" y2="218" />
+    <line x1="755" y1="32" x2="755" y2="218" />
+    <line x1="810" y1="32" x2="810" y2="218" />
+    <line x1="865" y1="32" x2="865" y2="218" />
+    <line x1="675" y1="68" x2="905" y2="68" />
+    <line x1="675" y1="125" x2="905" y2="125" />
+    <line x1="675" y1="182" x2="905" y2="182" />
+  </g>
+
+  <rect class="float-a" x="724" y="54" width="68" height="68" rx="16" fill="#8B5CF6" fill-opacity="0.18" stroke="#A78BFA" stroke-opacity="0.55" stroke-width="1.5" />
+  
